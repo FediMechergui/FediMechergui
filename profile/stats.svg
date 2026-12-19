@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Fedi Mechergui&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 39, Total Commits  (last year) : 742, Total PRs: 20, Total PRs Merged: 18, Merged PRs Percentage: 90.00, Total PRs Reviewed: 1, Total Issues: 5, Total Discussions Started: 5, Total Discussions Answered: 4, Contributed to (last year): 3</desc>
+        <desc id="descId">Total Stars Earned: 39, Total Commits  (last year) : 751, Total PRs: 22, Total PRs Merged: 20, Merged PRs Percentage: 90.91, Total PRs Reviewed: 1, Total Issues: 5, Total Discussions Started: 5, Total Discussions Answered: 4, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 143.55047571847888;
+        stroke-dashoffset: 142.11643619461958;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >742</text>
+      >751</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >20</text>
+      >22</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >18</text>
+      >20</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >90.00 %</text>
+      >90.91 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
